@@ -1,6 +1,14 @@
 {
-  "updated": "2026-10-15T20:19:05+00:00",
+  "updated": "2026-11-22T13:40:02+00:00",
   "items": [
+    {
+      "name": "gestion-conge-simulation",
+      "url": "https://github.com/df-x-strike/gestion-conge-simulation",
+      "description": "Application gestion des conges pour test de déploiement dans un environnement virtuel",
+      "language": "Python",
+      "topics": [],
+      "pushed_at": "2026-11-22T10:42:27Z"
+    },
     {
       "name": "vlan-segmentation-packet-tracer",
       "url": "https://github.com/df-x-strike/vlan-segmentation-packet-tracer",
