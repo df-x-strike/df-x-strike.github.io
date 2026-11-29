@@ -1,6 +1,11 @@
 {
-  "updated": "2026-10-15T20:19:06+00:00",
+  "updated": "2026-11-29T14:38:01+00:00",
   "items": [
+    {
+      "id": "xRFecYSwoi4",
+      "title": "Test d'intrusion pour débutants : le cycle complet d'une attaque (Kali, Nmap, Metasploit, DVWA)",
+      "published": "2026-11-29T04:19:36+00:00"
+    },
     {
       "id": "qitwr65YH8A",
       "title": "Sécuriser le réseau d'une petite organisation : VLAN, ACL et sécurité des switchs (Packet Tracer)",
